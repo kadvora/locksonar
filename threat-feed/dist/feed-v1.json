@@ -1,8 +1,8 @@
 {
     "schema_version": "1.0.0",
     "feed_id": "locksonar-community-v1",
-    "generated_at": "2026-12-27T21:46:49Z",
-    "sequence_number": 2026121646,
+    "generated_at": "2026-12-28T04:13:44Z",
+    "sequence_number": 2026121647,
     "branches": {
         "2.4.9": {
             "latest_base_release": "2.4.9",
